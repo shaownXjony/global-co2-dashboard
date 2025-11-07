@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.egg-info/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+Scripts/
+bin/
+Lib/
+Include/
+
+# IDE & editor files
+.vscode/
+.idea/
+.DS_Store
+
+# OS files
+Thumbs.db
+desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# Logs & cache
+*.log
+cache/
+__pycache__/
+*.pytest_cache/
+
+# Data files (ignore heavy raw data)
+data/raw_*
+data/*.zip
+data/*.tar
+data/*.gz
+
+# Keep cleaned dataset but ignore huge files
+!data/cleaned_global_co2.csv
+
+# Test reports
+htmlcov/
+.coverage
+
+# Deployment artifacts
+*.env
+.env/
+Procfile
+Dockerfile
+.dockerignore

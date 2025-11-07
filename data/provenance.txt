@@ -1,0 +1,7 @@
+Source: Our World in Data — CO2 and Greenhouse Gas Emissions
+URL: https://ourworldindata.org/co2-and-greenhouse-gas-emissions
+Downloaded from raw GitHub CSV at: https://raw.githubusercontent.com/owid/co2-data/master/owid-co2-data.csv
+Local file: ../data\raw_global_co2.csv
+Downloaded on: 2025-11-06 22:07:11.226246
+License: CC BY 4.0 (Our World in Data)
+Notes: Keep original raw file unchanged. Next step: create cleaning plan and then produce cleaned CSV.
